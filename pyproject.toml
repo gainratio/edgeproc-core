@@ -41,7 +41,7 @@ dependencies = [
 [project.optional-dependencies]
 pgvector = [
     "pgvector>=0.5.1",
-    "sqlalchemy[asyncio]>=2.1.4",
+    "sqlalchemy[asyncio]>=2.1.9",
     "numpy>=1.26.0",
 ]
 dev = [
