@@ -1,5 +1,5 @@
 [build-system]
-requires = ["hatchling==1.32.4"]
+requires = ["hatchling==1.33.0"]
 build-backend = "hatchling.build"
 
 [project]
@@ -35,41 +35,41 @@ classifiers = [
 ]
 
 dependencies = [
-    "pydantic>=2.14.0",
+    "pydantic>=2.14.4",
 ]
 
 [project.optional-dependencies]
 pgvector = [
     "pgvector>=0.5.1",
     "sqlalchemy[asyncio]>=2.1.4",
-    "numpy>=1.26.0",
+    "numpy>=2.5.5",
 ]
 dev = [
-    "pytest>=7.4.3",
-    "pytest-asyncio>=1.4.0",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
     "pytest-cov>=7.1.0",
-    "mypy>=2.4.0",
-    "ruff>=0.16.10",
+    "mypy>=2.4.1",
+    "ruff>=0.17.6",
     "xenon>=0.9.0",
     "radon>=6.0.0",
-    "poethepoet>=0.48.0",
-    "pyyaml>=6.0",  # tests/test_workflow_security.py parses .github/workflows/*.yml
-    "hatchling==1.32.4",  # locked build backend used without isolation
+    "poethepoet>=0.49.0",
+    "pyyaml>=6.0.4",  # tests/test_workflow_security.py parses .github/workflows/*.yml
+    "hatchling==1.33.0",  # locked build backend used without isolation
     "pip-audit==2.10.1",  # locked dependency-audit executable and transitive graph
 ]
 
 [dependency-groups]
 dev = [
-    "pytest>=7.4.3",
-    "pytest-asyncio>=1.4.0",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
     "pytest-cov>=7.1.0",
-    "mypy>=2.4.0",
-    "ruff>=0.16.10",
+    "mypy>=2.4.1",
+    "ruff>=0.17.6",
     "xenon>=0.9.0",
     "radon>=6.0.0",
-    "poethepoet>=0.48.0",
-    "pyyaml>=6.0",  # tests/test_workflow_security.py parses .github/workflows/*.yml
-    "hatchling==1.32.4",  # locked build backend used without isolation
+    "poethepoet>=0.49.0",
+    "pyyaml>=6.0.4",  # tests/test_workflow_security.py parses .github/workflows/*.yml
+    "hatchling==1.33.0",  # locked build backend used without isolation
     "pip-audit==2.10.1",  # locked dependency-audit executable and transitive graph
 ]
 
